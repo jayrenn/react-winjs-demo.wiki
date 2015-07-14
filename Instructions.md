@@ -1,3 +1,12 @@
+#### Table of contents
+1. [Installing the prerequisites](https://github.com/jayrenn/react-winjs-demo/wiki/Instructions#installing-the-prerequisites)
+2. [Setting up your workspace](https://github.com/jayrenn/react-winjs-demo/wiki/Instructions#setting-up-your-workspace)
+3. [Creating your React app](https://github.com/jayrenn/react-winjs-demo/wiki/Instructions#creating-your-react-app)
+4. [Adding the WinJS SplitView control](https://github.com/jayrenn/react-winjs-demo/wiki/Instructions#adding-the-winjs-splitview-control)
+5. [Adding the WinJS Pivot control](https://github.com/jayrenn/react-winjs-demo/wiki/Instructions#adding-the-winjs-pivot-control)
+6. [Adding the data](https://github.com/jayrenn/react-winjs-demo/wiki/Instructions#adding-the-data)
+7. [Adding the styles](https://github.com/jayrenn/react-winjs-demo/wiki/Instructions#adding-the-styles)
+
 #### Installing the prerequisites
 
 Install `npm` and `git`.
