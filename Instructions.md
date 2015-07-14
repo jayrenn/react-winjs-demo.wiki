@@ -111,6 +111,8 @@ Remove the unused markup.
 </body>
 ```
 
+#### Adding the WinJS SplitView control
+
 ##### bundles/bundle.jsx
 
 Import your required modules.
@@ -358,6 +360,8 @@ var App = React.createClass({
     );
 ```
 
+#### Adding the WinJS Pivot control
+
 ##### bundles/components/Pivot.jsx
 
 Let's move on to the `Pivot` module. We'll start, as always, by importing our required modules and creating the component for export.
@@ -477,6 +481,8 @@ var Pivot = React.createClass({
         </ReactWinJS.Pivot.Item>
 ```
 
+#### Adding the data
+
 ##### bundles/components/Scores.jsx
 
 Import the required module and our sample data. Create the component for export.
@@ -525,6 +531,8 @@ var Scores = React.createClass({
   }
 });
 ```
+
+#### Adding the styles
 
 ##### css/app.scss
 
