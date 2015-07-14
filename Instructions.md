@@ -77,7 +77,7 @@ Add `"node-copy"` to `package.json` anywhere in the file.
 
 (Optional) Delete the files and folders that will be unused for this project: `html/templates`, `html/swig.html`, `bundles/vendor`.
 
-Run `gulp`.
+Run `gulp` to make sure your app is ready for development.
 ```
 gulp
 ```
