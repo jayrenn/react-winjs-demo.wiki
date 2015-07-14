@@ -9,29 +9,26 @@
 
 #### Installing the prerequisites
 
-Install `npm` and `git`.
+Install [npm](https://www.npmjs.com/) and [git](http://www.git-scm.com/).
 
 Create your project folder, and the `cd` into that empty folder.
 
-Install Yeoman generator, `generator-appx`, and `gulp`.
+Install [Yeoman](http://yeoman.io/), [generator-appx](https://github.com/MicrosoftEdge/generator-appx), and [gulp](http://gulpjs.com/).
 ```
 npm install -g yo generator-appx gulp
 ```
 
-Create the project scaffolding.
+Create the project scaffolding. Answer yes to all the `Y/n` questions. The other prompts are not yet hooked up at the time this was written.
 ```
 yo appx
 ```
-Develop on Windows 10: yes.
-Automatically install dependencies: yes.
-(The rest of the prompts are not yet hooked up)
 
-Install `react-winjs`.
+Install [react-winjs](https://github.com/winjs/react-winjs).
 ```
 npm install react-winjs --save
 ```
 
-Install `reactify`.
+Install [reactify](https://github.com/andreypopp/reactify).
 ```
 npm install reactify --save-dev
 ```
@@ -709,3 +706,8 @@ Finally, we'll style the content.
   top: 2px;
 }
 ```
+
+#### Helpful links
+* [WinJS GitHub repo](https://github.com/winjs/winjs)
+* [WinJS Try Site](http://try.buildwinjs.com)
+* [React-WinJS GitHub repo](https://github.com/winjs/react-winjs)
