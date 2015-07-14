@@ -1,5 +1,3 @@
-# Instructions
-
 #### Installing the prerequisites
 
 Install `npm` and `git`.
