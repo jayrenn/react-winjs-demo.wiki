@@ -1,3 +1,5 @@
+[View the live demo](http://jayrenn.github.io/react-winjs-demo/).
+
 #### Table of contents
 1. [Installing the prerequisites](https://github.com/jayrenn/react-winjs-demo/wiki/Instructions#installing-the-prerequisites)
 2. [Setting up your workspace](https://github.com/jayrenn/react-winjs-demo/wiki/Instructions#setting-up-your-workspace)
