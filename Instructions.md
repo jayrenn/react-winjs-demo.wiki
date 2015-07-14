@@ -6,6 +6,7 @@
 5. [Adding the WinJS Pivot control](https://github.com/jayrenn/react-winjs-demo/wiki/Instructions#adding-the-winjs-pivot-control)
 6. [Adding the data](https://github.com/jayrenn/react-winjs-demo/wiki/Instructions#adding-the-data)
 7. [Adding the styles](https://github.com/jayrenn/react-winjs-demo/wiki/Instructions#adding-the-styles)
+8. [Helpful links](https://github.com/jayrenn/react-winjs-demo/wiki/Instructions#helpful-links)
 
 #### Installing the prerequisites
 
