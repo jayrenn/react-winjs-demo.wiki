@@ -492,6 +492,8 @@ var Pivot = React.createClass({
 
 #### Adding the data
 
+[Download](https://github.com/jayrenn/react-winjs-demo/blob/master/src/js/data.js) the `data.js` file off of the repo. Add it to your `js` folder.
+
 ##### bundles/components/Scores.jsx
 
 Import the required module and our sample data. Create the component for export.
@@ -545,7 +547,9 @@ var Scores = React.createClass({
 
 ##### css/app.scss
 
-Let's add some styles. First, we'll define the default app styles.
+Let's add some styles. Open your `app.scss` file within the `css` folder.
+
+First, we'll define the default app styles.
 ```css
 /* css/app.scss */
 .win-navbarcommand-button {
