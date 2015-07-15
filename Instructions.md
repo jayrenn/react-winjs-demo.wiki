@@ -89,16 +89,20 @@ gulp
 
 ##### html/index.html
 
-Set your app title.
+Set your app title and add the metadata.
 ```html
 <!-- html/index.html -->
 <title>React-WinJS Responsive app</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="msapplication-tap-highlight" content="no" />
 ```
 
 Add the WinJS references.
 ```html
 <!-- html/index.html -->
 <title>React-WinJS Responsive app</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="msapplication-tap-highlight" content="no" />
 
 <!-- WinJS references -->
 <link rel="stylesheet" href="node_modules/winjs/css/ui-light.css" />
