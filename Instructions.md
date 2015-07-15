@@ -714,7 +714,7 @@ Finally, we'll style the content.
 ```
 
 #### Deploy your app
-Run `gulp` to open the app in your favorite browser.
+Run `gulp` to deploy the app in your favorite browser.
 ```
 gulp
 ```
