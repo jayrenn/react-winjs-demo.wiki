@@ -710,6 +710,17 @@ Finally, we'll style the content.
 }
 ```
 
+#### Deploy your app
+Run `gulp` to open the app in your favorite browser.
+```
+gulp
+```
+
+You can also deploy as a Windows 10 app.
+```
+gulp appx:dev
+```
+
 #### Helpful links
 * [WinJS GitHub repo](https://github.com/winjs/winjs)
 * [WinJS Try Site](http://try.buildwinjs.com)
