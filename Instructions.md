@@ -287,7 +287,7 @@ var splitViewConfigs = {
 };
 
 function getMode() {
-	return (
+  return (
     window.innerWidth <= 480 ? "small" :
     window.innerWidth <= 1024 ? "medium" :
     "large"
@@ -320,8 +320,8 @@ var App = React.createClass({
   },
   // ...
   componentDidMount: function () {
-		window.addEventListener('resize', this.handleResize);
-	},
+    window.addEventListener('resize', this.handleResize);
+  },
   componentWillUnmount: function () {
     window.removeEventListener('resize', this.handleResize);
   },
@@ -411,8 +411,8 @@ var Pivot = React.createClass({
           <p>Standings</p>
         </ReactWinJS.Pivot.Item>
       </ReactWinJS.Pivot>
-		);
-	}
+    );
+  }
 });
 ```
 
@@ -435,7 +435,7 @@ var Pivot = React.createClass({
       </div>
     );
     
-		return (
+    return (
       <ReactWinJS.Pivot
         id="pivot"
         selectedIndex={3}
@@ -453,7 +453,7 @@ var Pivot = React.createClass({
   handlePaneChange: function () {
     return this.props.paneOpened ? "paneOpened" : "paneClosed";
   },
-	render: function () {
+  render: function () {
     var customLeftHeaderComponent = (
       <div className="left">
         <ReactWinJS.SplitViewPaneToggle
@@ -513,7 +513,7 @@ Here we will take the data and iterate through each line item, rendering a DOM e
 ```javascript
 // bundles/components/Scores.jsx
 var Scores = React.createClass({
-	render: function () {
+  render: function () {
     var fixtureNodes = Data.fixtures.map(function (fixture, i) {
       return (
         <div className="fixture" key={i}>
