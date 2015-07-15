@@ -676,7 +676,7 @@ Finally, we'll style the content.
   padding: 10px;
   display: inline-block;
   background-color: #f2f2f2;;
-  font-family: Segoe UI Light;
+  font-family: Segoe UI Light, Helvetica;
   text-align: left;
 }
 
@@ -691,7 +691,8 @@ Finally, we'll style the content.
 }
 
 .fixture .scores .winner {
-  font-family: Segoe UI;
+  font-family: Segoe UI, Helvetica;
+  font-weight: 600;
 }
 
 .fixture .scores .logo {
