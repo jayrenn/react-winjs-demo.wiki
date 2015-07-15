@@ -1,5 +1,7 @@
 [View the live demo](http://jayrenn.github.io/react-winjs-demo/).
 
+If you ever get stuck, the [completed source code](https://github.com/jayrenn/react-winjs-demo/tree/master/src) is available on the repo.
+
 #### Table of contents
 1. [Installing the prerequisites](https://github.com/jayrenn/react-winjs-demo/wiki/Instructions#installing-the-prerequisites)
 2. [Setting up your workspace](https://github.com/jayrenn/react-winjs-demo/wiki/Instructions#setting-up-your-workspace)
@@ -8,7 +10,8 @@
 5. [Adding the WinJS Pivot control](https://github.com/jayrenn/react-winjs-demo/wiki/Instructions#adding-the-winjs-pivot-control)
 6. [Adding the data](https://github.com/jayrenn/react-winjs-demo/wiki/Instructions#adding-the-data)
 7. [Adding the styles](https://github.com/jayrenn/react-winjs-demo/wiki/Instructions#adding-the-styles)
-8. [Helpful links](https://github.com/jayrenn/react-winjs-demo/wiki/Instructions#helpful-links)
+8. [Deploy your app](https://github.com/jayrenn/react-winjs-demo/wiki/Instructions#deploy-your-app)
+9. [Helpful links](https://github.com/jayrenn/react-winjs-demo/wiki/Instructions#helpful-links)
 
 #### Installing the prerequisites
 
