@@ -297,7 +297,7 @@ function getMode() {
 var App = React.createClass({
 ```
 
-As you can see above, when your app has a width less than or equal to `480px`, the mode will be set as `small`. When your app has a width less than or equal to `1024px`, the mode will be set as `medium`. Any widths greater than `1024px` will result in the mode being set as `large`.
+As you can see above, when your app has a width less than or equal to `480px`, the mode will be set as `small`. When your app has a width less than or equal to `1024px`, the mode will be set as `medium`. Any width greater than `1024px` will result in the mode being set as `large`.
 
 Let's implement the logic to dynamically update the mode.
 ```javascript
